@@ -1,0 +1,21 @@
+# Telegram Bot Token (получите у @BotFather)
+TELEGRAM_API_TOKEN=your_telegram_bot_token_here
+
+# GPTunnel API Key (получите на https://gptunnel.ru)
+# После регистрации создайте API-ключ в личном кабинете в разделе "API"
+# Можно использовать GPTUNNEL_KEY или OPENAI_API_KEY
+GPTUNNEL_KEY=your_gptunnel_key_here
+
+# Альтернативный вариант (если GPTUNNEL_KEY не установлен)
+# OPENAI_API_KEY=your_gptunnel_key_here
+
+# GPTunnel Base URL (опционально, по умолчанию https://gptunnel.ru/v1/)
+# Base URL для OpenAI-совместимого API через gptunnel.ru
+GPTUNNEL_BASE_URL=https://gptunnel.ru/v1/
+
+# OpenAI Model (опционально, по умолчанию gpt-4o-mini)
+# Доступные модели можно посмотреть на https://gptunnel.ru
+OPENAI_MODEL=gpt-4o-mini
+
+# MCP Server URL (опционально, по умолчанию http://localhost:5000)
+MCP_SERVER_URL=http://localhost:5000
